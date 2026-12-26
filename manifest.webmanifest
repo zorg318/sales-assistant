@@ -1,0 +1,11 @@
+{
+  "name": "Помощник продаж",
+  "short_name": "Продажи",
+  "description": "Рабочая шпаргалка по дополнительным услугам ГарантСервис",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#f4f6fb",
+  "lang": "ru"
+}
